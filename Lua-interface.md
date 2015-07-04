@@ -7,6 +7,8 @@ Lua standard library is supported (mostly).
 Module `sys`
 ------------
 
+This module is a bunch of native utilities that may be called from Lua code.
+
 * `sys.heapinfo()` – prints essential information about the kernel heap into tty and writes detailed information about each heap chunk to the kernel log (usually COM1). Does not return anything.
 
 * `sys.mem(addr [,len])` - prints hexadecimal and ASCII representation of `len` bytes (0x100 by default) starting from `addr` in kernel virtual memory. Does not return anything.
