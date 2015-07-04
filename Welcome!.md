@@ -1,6 +1,6 @@
 Welcome to the COSEC wiki!
 
-COSEC is a half-finished BSD-like kernel for x86. It also has a built-in kernel-mode Lua shell.
+COSEC is a half-finished BSD-like kernel for x86. It also has a built-in kernel-mode [Lua shell](https://github.com/EarlGray/COSEC/wiki/Lua-interface).
 
 Implemented at the moment:
 - a subset of libc, kernel heap;
