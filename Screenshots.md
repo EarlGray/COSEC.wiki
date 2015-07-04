@@ -21,3 +21,8 @@ Accessing hardware ports from Lua:
 ![cosec_luahw](http://dmytrish.net/img/cosec/lua_cmos.png)
 
 
+***
+
+Multithreading demo on real hardware:
+
+![hw_multithr](http://img266.imageshack.us/img266/8025/101010r.jpg)
