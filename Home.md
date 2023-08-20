@@ -10,6 +10,7 @@ Implemented at the moment:
 - unix-like filesystem "devices": /dev/kmsg, /dev/tty*;
 - a simple demo of multithreading;
 - parsing ELF files; kernel symbols introspection; parsing an `init` executable;
+- a virtio-net driver and a network stack with rudimentory support for IPv4, UDP, DHCP and ICMP pings. 
 
 Userspace processes are being worked on:
 - there are system calls;
